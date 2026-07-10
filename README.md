@@ -90,7 +90,7 @@ Durante os testes com o NotebookLM observei que:
 
 ---
 
-# 📖 Miniguia de Estudos
+# Miniguia de Estudos
 
 ## O que é Java?
 
