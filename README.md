@@ -170,6 +170,6 @@ O NotebookLM mostrou ser uma ferramenta útil para organizar conteúdos, resumir
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 Projeto desenvolvido por **Adrielle Castro** como parte do desafio da **(DIO)**.
